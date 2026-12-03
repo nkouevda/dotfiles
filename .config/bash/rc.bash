@@ -26,8 +26,8 @@ shopt -s histappend
 # Ignore commands that start with whitespace; ignore and erase duplicates
 export HISTCONTROL="ignoreboth:erasedups"
 export HISTFILE="$XDG_STATE_HOME/bash/history"
-export HISTFILESIZE=1000
-export HISTSIZE=1000
+export HISTFILESIZE=10000
+export HISTSIZE=10000
 
 # Homebrew
 if [[ "$(uname -s)" == "Darwin" ]]; then
